@@ -1,94 +1,69 @@
-\# Smart Expense Tracker Database System
+## Smart Expense Tracker – Java Desktop Application
+
+A desktop-based expense management application developed using Java Swing and MySQL. The application helps users manage daily transactions, monitor income and expenses, visualize spending patterns, and manage monthly budgets.
+
+### Tech Stack
+- Java 23
+- Java Swing
+- MySQL
+- JDBC
+- Maven
+- JFreeChart
+
+### Features
+- Interactive dashboard displaying total income, expenses, and current balance.
+- Add, view, update, and delete income and expense transactions.
+- Category-wise expense visualization using pie charts.
+- Monthly spending analysis using bar charts.
+- Monthly budget management.
+- MySQL database integration for persistent storage.
+
+### Database
+The application uses four main tables:
+- Users
+- Categories
+- Transactions
+- Budgets
+
+Additional database features include SQL views, stored procedures, triggers, and analytical queries.
+
+### Run Locally
+
+1. Install Java JDK 23, Maven, and MySQL Server.
+2. Create the `smartexpensetracker` database using the provided SQL scripts.
+3. Configure the `DB_USER` and `DB_PASSWORD` environment variables.
+4. Build the project:
+
+   `mvn clean compile`
+
+5. Launch the application:
+
+   `mvn exec:java "-Dexec.mainClass=com.smartexpense.app.Main"`
+
+### Project Structure
+- `src/` – Java application source code.
+- `database SQL files` – Original MySQL schema, queries, procedures, triggers, and views.
+- `screenshots/` – Application screenshots.
+- `pom.xml` – Maven configuration.
 
 
+## Application Screenshots
 
-\## Project Description
+### Dashboard
+Displays total income, expenses, current balance, category-wise expenses and monthly spending.
 
+![Dashboard](screenshots/dashboard.png)
 
+### Transaction Management
+Supports adding, viewing, editing and deleting income and expense transactions.
 
-Smart Expense Tracker is a SQL-based database project developed to manage personal financial activities efficiently. The system allows users to track income, expenses, transaction categories, and budgets while generating useful financial insights.
+![Transactions](screenshots/transactions.png)
 
+### Budget Management
+Displays category-wise monthly budgets, amount spent and remaining budget.
 
-
-\## Features
-
-
-
-\- User management
-
-\- Expense tracking
-
-\- Income tracking
-
-\- Budget management
-
-\- Transaction categorization
-
-\- Expense summary reports
-
-\- Views
-
-\- Stored procedures
-
-\- Triggers
-
-\- SQL analytics
+![Budgets](screenshots/budgets.png)
 
 
-
-\## Technologies Used
-
-
-
-\- MySQL Server 8.4
-
-\- MySQL Workbench
-
-\- SQL
-
-
-
-\## Database Tables
-
-
-
-\- Users
-
-\- Categories
-
-\- Transactions
-
-\- Budgets
-
-
-
-\## Advanced SQL Concepts Used
-
-
-
-\- Primary Key
-
-\- Foreign Key
-
-\- JOIN
-
-\- Aggregate Functions
-
-\- Views
-
-\- Stored Procedures
-
-\- Triggers
-
-
-
-\## Future Enhancements
-
-
-
-\- Web application integration
-
-\- Expense prediction using AI
-
-\- Dashboard visualization
-
+### Note
+This project is intended for educational and personal expense-management purposes.
